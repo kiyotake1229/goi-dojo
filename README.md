@@ -80,6 +80,7 @@ git add -A && git commit -m "変更内容" && git push
 
 - [x] iOSビルド確認（GitHub Actions の macOS ランナーで `pod install` → `xcodebuild` 成功。手元にXcodeが無いため）
 - [x] プライバシーマニフェスト（`PrivacyInfo.xcprivacy`）を同梱し、ビルド確認を Xcode 26 に固定（docs #0002）
+- [x] 起動のときに画面が真っ黒になる不具合を直した（2026-12-15。起動画面の画像を 2048×2048 に。docs #0004）
 - [ ] 実機で触覚・通知・データ永続化を確認
 - [x] GitHub Pages（`goi-dojo` リポジトリ）を作成しサポートURLを公開
 - [ ] App Store 用スクリーンショット（6.7 / 6.5 / 5.5 インチ）

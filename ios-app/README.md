@@ -14,7 +14,7 @@ Webアプリ本体（`../index.html`）をネイティブiOSアプリとして�
 | Capacitorプロジェクト | 構築済み（`work.ltv.goidojo` / 語彙道場） |
 | Xcodeプロジェクト生成 | 済み（`ios/App/App.xcworkspace`） |
 | Webアプリ同梱 | 済み（`ios/App/App/public/`） |
-| アプリアイコン・スプラッシュ | 生成済み（1024px・透過なし） |
+| アプリアイコン・スプラッシュ | 生成済み（1024px・透過なし）。起動画面の画像は 2048×2048（大きすぎると起動のときに真っ黒になる。docs #0004） |
 | ネイティブ触覚・通知・保存 | 組み込み済み（`../index.html` 内で `NATIVE` 分岐） |
 | 縦画面固定・ダーク表示 | 設定済み（`Info.plist`） |
 | `pod install` | 手元では未実行（Xcode無し）。**GitHub Actions の macOS 上で `pod install` → ビルド成功を確認済み**。Xcodeのある環境で下記を1回実行 |
@@ -47,7 +47,7 @@ ios-app/
 ```bash
 npm install        # 依存取得（初回のみ。node_modules は Dropbox 同期負荷のため削除してある）
 npm run sync       # ../index.html の変更をiOSプロジェクトへ反映
-npm run icons      # アイコン・スプラッシュ再生成（assets/icon.png から）
+npm run icons      # アイコン・スプラッシュ再生成（assets/icon.png から）。最後に起動画面の画像を 2048px に縮める（docs #0004）
 npm run open       # Xcodeで開く（要Xcode）
 ```
 
