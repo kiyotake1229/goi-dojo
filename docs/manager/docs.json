@@ -1,8 +1,18 @@
 {
-  "next_no": 5,
-  "total": 4,
-  "generated_at": "2026-12-15T11:21:39.964669",
+  "next_no": 6,
+  "total": 5,
+  "generated_at": "2026-12-23T00:50:17.761451",
   "documents": [
+    {
+      "no": 5,
+      "date": "2026-12-23",
+      "type": "BUG",
+      "category": "PWA",
+      "title": "ほかのアプリの控えを消していた不具合",
+      "filename": "20261223_BUG_0005_PWA_ほかのアプリの控えを消していた不具合.md",
+      "extension": "md",
+      "summary": "「語彙道場」の Service Worker（`sw.js`）は、有効になる時に「今の名前以外の控え（キャッシュ）を全部消す」作りだった。ブラウザの控え（Cache Storage）は、公開先（`https://kiyotake1229.github.io`）ごとに1つで、フォルダ（`/goi-dojo/`）ごとには分かれない。そのため、語彙道場を初めて開いた時と、語彙道場の版が上がった時に、同じ"
+    },
     {
       "no": 4,
       "date": "2026-12-15",
